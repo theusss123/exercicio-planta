@@ -1,0 +1,79 @@
+*{
+    box-sizing: border-box;
+    margin: 0%;
+    padding: 0%;
+}
+
+
+.casa{
+    display: grid;
+    height: 100vh;
+    grid-template-columns: 1fr 0.5fr 0.5fr 1fr;
+    grid-template-areas: 
+    "quintal2 quintal2 quintal2 quintal2"
+    "cozinha cozinha copa quarto2"
+    "banheiro corredor corredor quarto1"
+    "atelie sala sala area"
+    "quintal quintal quintal quintal"
+    ;
+
+    gap: 20px;
+    margin: 20px;
+    height: 600px;
+    text-align: center;
+}
+
+.item1{
+    grid-area: quintal2;
+    background-color: brown;
+}
+
+.item2{
+    grid-area: cozinha;
+    background-color: blue;
+}
+
+.item3{
+    grid-area: copa;
+    background-color: darkorange;
+}
+
+.item4{
+    grid-area: quarto2;
+    background-color: aqua;
+}
+
+.item5{
+    grid-area: banheiro;
+    background-color: blueviolet;
+}
+
+.item6{
+    grid-area: corredor;
+    background-color: chartreuse;
+}
+
+.item7{
+    grid-area: quarto1;
+    background-color: darkgreen;
+}
+
+.item8{
+    grid-area: atelie;
+    background-color: deeppink;
+}
+
+.item9{
+    grid-area: sala;
+    background-color: gold;
+}
+
+.item10{
+    grid-area: area;
+    background-color: royalblue;
+}
+
+.item11{
+    grid-area: quintal;
+    background-color: darkseagreen;
+}
